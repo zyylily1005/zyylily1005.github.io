@@ -1,0 +1,591 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>IShowSpeed · 甲亢哥 — 非官方粉丝站</title>
+    <meta name="description" content="IShowSpeed（甲亢哥）的非官方粉丝站：十年时间线、声音插槽、表情包、MV 歌单与名场面。" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <link rel="icon" href="/public/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script defer src="/audio.js"></script>
+    <script defer src="/textfx.js"></script>
+    <script defer src="/lightbox.js"></script>
+    <script defer src="/app.js"></script>
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="danmaku" id="danmaku" aria-hidden="true"></div>
+    <div class="flash" id="flash" aria-hidden="true"></div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="ticker">
+        <span>● LIVE 24/7</span><span>SIUUUUU</span><span>SPEED DOES THE WORLD</span><span>甲亢哥</span><span>THE WORLD IS IN PLAY</span><span>WOOF WOOF</span>
+      </div>
+    </div>
+
+    <header class="hud">
+      <div class="hud-left">
+        <span class="rec"><i></i>LIVE</span>
+        <span class="viewers"><b id="viewers">128,904</b> watching</span>
+      </div>
+      <nav class="hud-nav" aria-label="章节导航">
+        <a href="#about">01 照片</a>
+        <a href="#timeline">02 十年</a>
+        <a href="#sound">03 声音</a>
+        <a href="#siuuu">04 SIUUU</a>
+        <a href="#music">05 歌单</a>
+        <a href="#memes">06 表情包</a>
+        <a href="#videos">07 名场面</a>
+        <a href="#why">08 为什么</a>
+      </nav>
+      <button class="hud-sound" type="button" id="soundToggle" aria-pressed="true">🔊 声音</button>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-grid" aria-hidden="true"></div>
+
+        <p class="kicker"><span class="kicker-dot" aria-hidden="true"></span>UNOFFICIAL FAN SITE · 非官方粉丝站</p>
+
+        <h1 class="hero-title" data-roll>
+          <span class="line line-1">I<span class="thin">SHOW</span></span>
+          <span class="line line-2">SPEED<i class="dot">.</i></span>
+        </h1>
+
+        <div class="hero-meta">
+          <span class="badge badge-green" data-danmaku="甲亢哥来了">甲亢哥</span>
+          <span class="badge badge-outline">Darren Watkins Jr.</span>
+          <span class="badge badge-red">2005 · Cincinnati</span>
+        </div>
+
+        <p class="hero-lede">
+          21 岁，全球最吵的男人。把摄像头扛到街上，把每一座城市变成现场——
+          <em>这不是主播，是一档全天候的真人秀。</em>
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-green" href="#about">往下看<span aria-hidden="true">↓</span></a>
+          <button class="btn btn-ghost" type="button" data-burst="SIUUU" data-danmaku="按一下就有" data-sound="siuuu">
+            按一下试试
+          </button>
+        </div>
+
+        <ul class="hero-stats">
+          <li><b data-count="63.4" data-suffix="M">0</b><span>YouTube 订阅</span></li>
+          <li><b data-count="11.8" data-suffix="B">0</b><span>频道总播放</span></li>
+          <li><b data-count="8" data-suffix="">0</b><span>次世界巡演</span></li>
+          <li><b data-count="130" data-suffix="+">0</b><span>条官方梗</span></li>
+        </ul>
+
+        <div class="scroll-hint" aria-hidden="true"><span></span>SCROLL</div>
+      </section>
+
+      <!-- ============ 01 照片 + 他是谁（合并） ============ -->
+      <section class="section section-cream about" id="about">
+        <div class="photo-band">
+          <img src="/assets/photos/photo-1.jpg" alt="Speed 在直播间" loading="lazy" decoding="async" />
+          <img src="/assets/photos/photo-2.jpg" alt="Speed 在颁奖礼" loading="lazy" decoding="async" />
+          <img src="/assets/photos/photo-3.jpg" alt="Speed 在厨房" loading="lazy" decoding="async" />
+          <img src="/assets/photos/photo-4.jpg" alt="Speed 在晚宴" loading="lazy" decoding="async" />
+        </div>
+
+        <div class="section-inner">
+          <div class="section-head">
+            <span class="idx">01</span>
+            <h2 data-roll>他是谁<em>/ Who is Speed</em></h2>
+          </div>
+
+          <div class="who-grid">
+            <div class="who-copy">
+              <p class="lead">
+                <strong>IShowSpeed</strong>，本名 Darren Jason Watkins Jr.，
+                2005 年 1 月 21 日出生在俄亥俄州辛辛那提。中文互联网叫他
+                <mark>甲亢哥</mark>——因为他直播时的音量和心率，都不太像正常人。
+              </p>
+              <p>
+                2016 年开始做游戏内容，2020 年前后还只有十个观众。转折点是 2021 年：
+                他对着镜头崩溃、狂吼、学狗叫的切片在 TikTok 上疯传，两个月涨到一百万订阅。
+                之后是 C 罗、世界杯、世界巡演、WWE、自己的球鞋品牌。
+              </p>
+              <p class="dim">
+                他的内容几乎没有剧本：走到街上、被围观、失控、然后继续走。
+                这套东西别人学不来，所以他能把 63M 人按在屏幕前。
+              </p>
+            </div>
+
+            <aside class="fact-card" data-tilt>
+              <p class="card-label">QUICK FACTS</p>
+              <dl>
+                <div><dt>本名</dt><dd>Darren Jason Watkins Jr.</dd></div>
+                <div><dt>生日</dt><dd>2005.01.21 · 21 岁</dd></div>
+                <div><dt>出生地</dt><dd>Cincinnati, Ohio</dd></div>
+                <div><dt>绰号</dt><dd>Speed / 甲亢哥 / John Bobby</dd></div>
+                <div><dt>身份</dt><dd>YouTuber · 主播 · 说唱</dd></div>
+                <div><dt>签约</dt><dd>Warner Records</dd></div>
+              </dl>
+              <p class="card-note">数据截至 2026.12 · 来源：公开报道</p>
+            </aside>
+          </div>
+
+          <div class="strip strip-green" aria-hidden="true">
+            <span>SIUUU</span><span>SPEED</span><span>WOOF</span><span>甲亢哥</span><span>WORLD CUP</span><span>SPEED</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 02 十年 ============ -->
+      <section class="section section-dark" id="timeline">
+        <div class="section-head">
+          <span class="idx">02</span>
+          <h2 data-roll>十年<em>/ 2016 — 2026</em></h2>
+        </div>
+        <p class="section-lede">
+          从十个观众的直播间，到世界杯闭幕式。下面每一段都能点开视频，也能看到他是怎么从一个“会吼的主播”，
+          慢慢变成把一个国家的人逗笑、也把另一个国家的人唱哭的那种人。
+        </p>
+
+        <ol class="timeline">
+          <li class="tl reveal">
+            <span class="tl-year">2016</span>
+            <div class="tl-body">
+              <h3>开播 · 十个人的直播间</h3>
+              <p>
+                3 月注册账号，年底发出第一支视频。NBA 2K、Fortnite，对着空荡荡的聊天室说话。
+                他后来回忆，那时候一晚上能有十个人看就已经很开心了。
+              </p>
+              <div class="tl-media">
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+2016" target="_blank" rel="noreferrer">在 B 站找这一年 ↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2021</span>
+            <div class="tl-body">
+              <h3>切片元年 · 反应本身成了内容</h3>
+              <p>
+                一段他打游戏输掉后对着镜头咆哮的切片被 WorldStarHipHop 转发，随后在 TikTok 上炸开。
+                两个月从 10 万涨到 100 万订阅；《Shake》发布，如今播放超过 2.1 亿。
+                他证明了一件事：情绪不需要翻译。
+              </p>
+              <div class="tl-media">
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Shake" target="_blank" rel="noreferrer">搜《Shake》↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2022</span>
+            <div class="tl-body">
+              <h3>Ronaldo (Sewey) · 一个动作变成全球暗号</h3>
+              <p>
+                写给 C 罗的歌，把 SIUUU 变成全世界小孩都会喊的声音。
+                签约华纳，拿下 Streamy 突破主播；同年也因为直播事故被平台连续处罚。
+                天赋和麻烦，在他身上是同一枚硬币。
+              </p>
+              <div class="tl-media">
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Ronaldo+Sewey" target="_blank" rel="noreferrer">搜《Ronaldo (Sewey)》↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2023</span>
+            <div class="tl-body">
+              <h3>见到偶像 · 那个只会吼的人说不出话</h3>
+              <p>
+                6 月 17 日，里斯本。他终于在球场边见到 C 罗，当场哭到说不出完整句子。
+                那天很多人才发现，他所有的吵闹底下，是一个普通的、把偶像海报贴在墙上的男孩。
+              </p>
+              <div class="tl-media">
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+%E8%A7%81%E5%88%B0C%E7%BD%97" target="_blank" rel="noreferrer">搜「见到 C 罗」↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2024</span>
+            <div class="tl-body">
+              <h3>世界巡演时代 · 从“主播”变成“事件”</h3>
+              <p>
+                欧洲杯巡播累计 25 亿播放；东南亚一站同时在线上百万；他站上 WrestleMania XL 的擂台。
+                他走到哪里，哪里的街道就会被围住——保镖比粉丝还紧张，而他只管往前冲。
+              </p>
+              <div class="tl-media">
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+%E6%AC%A7%E6%B4%B2%E6%9D%AF+%E5%B7%A1%E6%BC%94" target="_blank" rel="noreferrer">搜「欧洲杯巡演」↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2025</span>
+            <div class="tl-body">
+              <h3>中国行 · “甲亢哥”这个名字</h3>
+              <p>
+                中国和蒙古巡播。学中文、穿传统服饰、在街头和陌生人打乒乓球、被安排了一场“中式婚礼”。
+                中文互联网叫他甲亢哥——这个名字里没有恶意，更多是“这人怎么这么有劲”。
+                同年 35 天跑完美国 25 州，28 天跑完非洲 20 国。
+              </p>
+              <div class="tl-media">
+                <button class="tl-video" type="button" data-bv="BV1WzNhzREKQ" data-title="Higher · 官方 MV（2025）">▶ 看《Higher》官方 MV</button>
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+%E4%B8%AD%E5%9B%BD%E8%A1%8C" target="_blank" rel="noreferrer">搜「中国行」↗</a>
+              </div>
+            </div>
+          </li>
+          <li class="tl reveal">
+            <span class="tl-year">2026</span>
+            <div class="tl-body">
+              <h3>全球峰值 · 站在世界杯闭幕式上</h3>
+              <p>
+                生日当天突破 5000 万订阅；加入加纳国籍，得到当地名字 Barima Kofi Akuffo；
+                在世界杯闭幕式唱《World Cup (Champions)》；12 月再回中国，广州直播照旧人山人海；
+                个人品牌 Balun 上线，口号是 “The World is in Play”。
+              </p>
+              <div class="tl-media">
+                <button class="tl-video" type="button" data-bv="BV1jwV663EjR" data-title="World Cup (Champions) · 2026 世界杯">▶ 世界杯闭幕式</button>
+                <button class="tl-video" type="button" data-bv="BV1ijC4zbE4p" data-title="广州我来了 · 2026.12.11 直播回放">▶ 广州直播回放</button>
+                <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+%E4%B8%96%E7%95%8C%E6%9D%AF" target="_blank" rel="noreferrer">搜「世界杯」↗</a>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <div class="ambassador reveal">
+          <p class="amb-kicker">BEYOND THE MEMES · 三个阶段</p>
+          <h3>从“甲亢哥”到“文化大使”：一个网红的自我重塑</h3>
+
+          <div class="amb-phases">
+            <article class="amb-phase">
+              <p class="amb-phase-tag">01 · 争议期</p>
+              <h4>曾经的“烂梗网红”</h4>
+              <ul>
+                <li>早期以吱哇乱叫的过度反应出名，被网友觉得“像猴子”，因此得名“甲亢哥”。</li>
+                <li>出圈片段多与地狱笑话、种族梗有关：AI 把自己换成大猩猩、玩黑奴种植园游戏、听到《阳光彩虹小白马》后破防爆鸣尖叫、擅长学狗叫。</li>
+                <li>把足球当直播噱头：夸张地崇拜 C 罗、厌恶梅西，抱着 C 罗蜡像痛哭。</li>
+                <li>黑料不少：辱骂女玩家被《无畏契约》永久封禁、推广疑似骗局的加密货币、世界杯上对穿梅西球衣的中国人用奇怪语调问好，被指“嘲讽中文”。</li>
+                <li>当时人们认为，他迎合了年轻一代娱乐至上、浮夸拜金、反抗主流道德的取向。</li>
+              </ul>
+              <p class="amb-note">
+                需要记得：这些片段大多发生在他未成年时期，且只是数千小时直播里的零散切片。
+              </p>
+            </article>
+
+            <article class="amb-phase">
+              <p class="amb-phase-tag">02 · 转折期</p>
+              <h4>19 岁，走进真实世界</h4>
+              <ul>
+                <li>2024 年，他开启无剧本的旅行直播，主动走进各国，被真实世界的人和事重塑。</li>
+                <li>在旅途中真实地展示各国文化与人民，逐渐消除了外界对他本人（黑人、网红）以及对他所到国家的刻板印象。</li>
+                <li>他去过的国家越来越多：欧洲、东南亚、南美、中国、非洲、加勒比，近 70 个国家和地区。</li>
+              </ul>
+            </article>
+
+            <article class="amb-phase">
+              <p class="amb-phase-tag">03 · 升华期</p>
+              <h4>“文化大使”的新定位</h4>
+              <ul>
+                <li>WIRED 等媒体已经不再叫他“网红 / 主播”，而称他为“新一代人的文化符号”。</li>
+                <li>他创作的世界杯同人曲《World Cup (Champions)》口碑甚至高过 FIFA 官方合作主题曲，被认为充满“世界大同”的力量和纯粹的体育精神。</li>
+                <li>通过个人真实体验（如中国行直播），打破偏见、促进不同文化间的理解，被不少海外网友称为“西方反华宣传终结者”，对中国软实力贡献巨大。</li>
+              </ul>
+            </article>
+          </div>
+
+          <p class="amb-source">
+            观点与事实整理自公开报道（虎嗅《靠黑人笑话起家的甲亢哥，用两年时间成了代表世界大同的文化大使》等）。
+            争议期与转折期的对照提醒我们：一个人的成长，不该被几千小时直播里的几个切片永远定义。
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ 03 声音 ============ -->
+      <section class="section section-sound" id="sound">
+        <div class="section-head">
+          <span class="idx">03</span>
+          <h2 data-roll>声音库<em>/ Soundboard</em></h2>
+        </div>
+        <p class="section-lede">
+          这一块是空的插槽——把音频放进 <code>assets/sounds/</code>，按键就响。没有文件时会提示缺哪个。
+        </p>
+
+        <div class="pads" id="pads" role="group" aria-label="音效按钮"></div>
+
+        <p class="sound-note">
+          键盘 <b>Q W E R / A S D F</b> 也能按 · 键位和文件名都写在下面的设置里
+          <button type="button" class="sound-toggle" id="soundToggleInline">🔊 声音：开</button>
+        </p>
+
+        <div class="sound-settings">
+          <button
+            type="button"
+            class="sound-panel-toggle"
+            id="soundPanelToggle"
+            aria-expanded="false"
+            aria-controls="soundPanel"
+          >⚙ 声音设置</button>
+
+          <div class="sound-panel" id="soundPanel" hidden>
+            <p class="sound-panel-note">
+              把音频文件按下面的文件名放进 <code>assets/sounds/</code> 目录，刷新页面即可生效。
+              支持 <code>mp3</code> / <code>wav</code> / <code>ogg</code> / <code>m4a</code>；
+              想换文件名或加新音效，改 <code>audio.js</code> 顶部的 <code>SLOTS</code> 数组。
+            </p>
+            <div class="sound-panel-body" id="soundPanelBody"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 04 SIUUU ============ -->
+      <section class="section section-red siuuu" id="siuuu">
+        <div class="siuuu-inner">
+          <p class="idx idx-light">04</p>
+          <h2 class="siuuu-title" id="siuuuTitle">SIUUU<span class="siuuu-dot">!</span></h2>
+          <p class="siuuu-lede">CR7 的头号信徒。点一下，整个页面陪你喊。</p>
+          <button class="siuuu-btn" type="button" id="siuuuBtn">喊一声 <span class="pulse" aria-hidden="true"></span></button>
+          <p class="siuuu-count">已喊 <b id="siuuuCount">0</b> 次</p>
+          <p class="siuuu-note">
+            想让这一声也有声音？把 <code>siuuu.mp3</code> 放进 <code>assets/sounds/</code>（键位 W）。
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ 05 歌单 ============ -->
+      <section class="section section-cream" id="music">
+        <div class="section-head">
+          <span class="idx">05</span>
+          <h2 data-roll>歌单<em>/ Music</em></h2>
+        </div>
+        <p class="section-lede">
+          他是真的在发歌，不是玩票——签的是华纳。带 ▶ 的直接在本页播放，其余点“搜 MV”去 B 站找原片。
+        </p>
+
+        <ul class="tracks" id="trackList">
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">World Cup (Champions)</span>
+            <span class="track-meta">2026 · FIFA 世界杯官方专辑</span>
+            <span class="track-actions">
+              <button class="tl-video" type="button" data-bv="BV1jwV663EjR" data-title="World Cup (Champions)">▶ MV</button>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">Higher</span>
+            <span class="track-meta">2025 · 官方 MV</span>
+            <span class="track-actions">
+              <button class="tl-video" type="button" data-bv="BV1WzNhzREKQ" data-title="Higher · 官方 MV">▶ MV</button>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">Speed Gang</span>
+            <span class="track-meta">2025 · EP</span>
+            <span class="track-actions">
+              <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Speed+Gang" target="_blank" rel="noreferrer">搜 MV ↗</a>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">Trip 2 Brazil</span>
+            <span class="track-meta">2024 · EP · Warner</span>
+            <span class="track-actions">
+              <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Trip+2+Brazil" target="_blank" rel="noreferrer">搜 MV ↗</a>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">World Cup</span>
+            <span class="track-meta">2022 · 英国单曲榜 52 位</span>
+            <span class="track-actions">
+              <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+World+Cup+2022" target="_blank" rel="noreferrer">搜 MV ↗</a>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">Ronaldo (Sewey)</span>
+            <span class="track-meta">2022 · 一切的开端</span>
+            <span class="track-actions">
+              <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Ronaldo+Sewey" target="_blank" rel="noreferrer">搜 MV ↗</a>
+            </span>
+          </li>
+          <li class="track reveal">
+            <span class="track-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="track-name">Shake</span>
+            <span class="track-meta">2021 · 2.1 亿播放</span>
+            <span class="track-actions">
+              <a class="tl-search" href="https://search.bilibili.com/all?keyword=IShowSpeed+Shake" target="_blank" rel="noreferrer">搜 MV ↗</a>
+            </span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ============ 06 表情包 ============ -->
+      <section class="section section-dark" id="memes">
+        <div class="section-head">
+          <span class="idx">06</span>
+          <h2 data-roll>表情包<em>/ Sticker Pack</em></h2>
+        </div>
+        <p class="section-lede">素材来自 ishowspeed.me 的梗图库。点一张，它会飞起来。</p>
+
+        <div class="meme-wall">
+          <button class="meme" type="button" data-tilt data-meme="SIUUUUU" data-danmaku="SIUUU" data-sound="siuuu">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-1.jpg" alt="Speed 在直播里" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">⚽</span>
+            <span class="meme-name">名场面</span>
+            <span class="meme-note">直播里最常被剪的一段</span>
+          </button>
+          <button class="meme" type="button" data-tilt data-meme="WOOF WOOF" data-danmaku="汪汪汪" data-sound="bark">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-2.jpg" alt="Speed 的 Deku 编辑" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">🐕</span>
+            <span class="meme-name">温柔脸</span>
+            <span class="meme-note">难得不吵的一张</span>
+          </button>
+          <button class="meme meme-wide" type="button" data-tilt data-meme="DON'T LAUGH" data-danmaku="不许笑" data-sound="scream">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-3.jpg" alt="C 罗与 Speed 的 AI 梗图" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">😤</span>
+            <span class="meme-name">不许笑挑战</span>
+            <span class="meme-note">他从来没赢过</span>
+          </button>
+          <button class="meme" type="button" data-tilt data-meme="GREEN SCREEN" data-danmaku="绿幕">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <span class="meme-art" aria-hidden="true">🟩</span>
+            <span class="meme-name">绿幕</span>
+            <span class="meme-note">人形特效素材库</span>
+          </button>
+          <button class="meme" type="button" data-tilt data-meme="WORLD CUP" data-danmaku="World Cup" data-sound="horn">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <span class="meme-art" aria-hidden="true">🏆</span>
+            <span class="meme-name">世界杯</span>
+            <span class="meme-note">2026 闭幕式演出</span>
+          </button>
+          <button class="meme meme-wide" type="button" data-tilt data-meme="BARK" data-danmaku="汪！" data-sound="bark">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-5.jpg" alt="Speed 在人群里吃炸鸡" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">🐶</span>
+            <span class="meme-name">狗叫连击</span>
+            <span class="meme-note">连点这张，看看会发生什么</span>
+          </button>
+          <button class="meme" type="button" data-tilt data-meme="CHINA" data-danmaku="甲亢哥！">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-6.jpg" alt="Speed 特写" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">🇨🇳</span>
+            <span class="meme-name">甲亢哥</span>
+            <span class="meme-note">中文互联网给他的名字</span>
+          </button>
+          <button class="meme" type="button" data-tilt data-meme="RAGE" data-danmaku="啊啊啊" data-sound="boom">
+            <span class="meme-tape" aria-hidden="true"></span>
+            <img class="meme-photo" src="/assets/photos/meme-4.jpg" alt="Speed 瞪圆眼睛" loading="lazy" decoding="async" onerror="this.classList.add('gone')" />
+            <span class="meme-art" aria-hidden="true">💥</span>
+            <span class="meme-name">秒崩</span>
+            <span class="meme-note">游戏输了就吼</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ 07 名场面 ============ -->
+      <section class="section section-cream" id="videos">
+        <div class="section-head">
+          <span class="idx">07</span>
+          <h2 data-roll>名场面<em>/ Watch</em></h2>
+        </div>
+        <p class="section-lede">来自 B 站的视频，点开才加载，不拖慢首屏。加载不出来就点“去 B 站看”。</p>
+
+        <div class="videos videos-2" id="videoList">
+          <button class="video" type="button" data-bv="BV1HwLKzgEnz" data-title="甲亢哥speed直播看自己切片都绷不住了">
+            <span class="video-thumb video-thumb-e"><span class="video-play" aria-hidden="true">▶</span><span class="video-badge">BILIBILI</span></span>
+            <span class="video-title">直播看自己切片都绷不住了</span>
+            <span class="video-meta">名场面 · 切片反应</span>
+          </button>
+          <button class="video" type="button" data-bv="BV1oqdMBsE3t" data-title="遇到了狗叫界的强劲对手">
+            <span class="video-thumb video-thumb-f"><span class="video-play" aria-hidden="true">▶</span><span class="video-badge">BILIBILI</span></span>
+            <span class="video-title">遇到了狗叫界的强劲对手</span>
+            <span class="video-meta">名场面 · 狗叫对决</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ 08 为什么做这个站 ============ -->
+      <section class="section section-dark why" id="why">
+        <div class="section-head">
+          <span class="idx">08</span>
+          <h2 data-roll>为什么做这个站<em>/ Why</em></h2>
+        </div>
+
+        <div class="why-grid">
+          <div class="why-copy">
+            <p class="lead">因为很少有人把“情绪”这么完整地交给陌生人。</p>
+            <p>
+              他的直播没有剪辑、没有台本，也没有“保持体面”这一层。高兴就跳，难过就哭，输一局游戏能把麦克风吼爆。
+              在一个所有人都在经营人设的时代，他反而像一面没打磨过的镜子——不精致，但非常真实。
+            </p>
+            <p>
+              更重要的是，这种不加滤镜的情绪能穿过语言。一个中国高中生、一个巴西街头的小孩、一个加纳的出租车司机，
+              可能听不懂他在喊什么，但都看得懂他在为什么高兴、为什么崩溃。
+              他后来走过的每一步——非洲 20 国、中国行、世界杯闭幕式——都在证明这件事：
+              <strong>最能让人坐在一起的，往往不是道理，是共同笑出声的那十几秒。</strong>
+            </p>
+            <blockquote>“The World is in Play.”</blockquote>
+          </div>
+
+          <aside class="why-card">
+            <p class="card-label">这个站是什么</p>
+            <ul>
+              <li><b>非官方</b><span>粉丝整理，与本人及团队无关</span></li>
+              <li><b>不收钱</b><span>没有广告、没有带货</span></li>
+              <li><b>不搬运</b><span>视频内嵌 B 站，图片只作展示</span></li>
+              <li><b>会更新</b><span>时间线按公开报道滚动修订</span></li>
+            </ul>
+          </aside>
+        </div>
+
+        <div class="socials">
+          <a href="https://www.youtube.com/@IShowSpeed" target="_blank" rel="noreferrer">YouTube ↗</a>
+          <a href="https://space.bilibili.com/" target="_blank" rel="noreferrer">B 站 ↗</a>
+          <a href="https://www.instagram.com/ishowspeed/" target="_blank" rel="noreferrer">Instagram ↗</a>
+          <a href="https://www.tiktok.com/@ishowspeed" target="_blank" rel="noreferrer">TikTok ↗</a>
+          <a href="https://x.com/ishowspeedsui" target="_blank" rel="noreferrer">X ↗</a>
+          <a href="https://www.twitch.tv/ishowspeed" target="_blank" rel="noreferrer">Twitch ↗</a>
+        </div>
+
+        <footer class="foot">
+          <p>
+            非官方粉丝站，与 IShowSpeed 本人及其团队无关。照片与梗图来自粉丝站 ishowspeed.me，版权归原作者，本站仅作个人练习；
+            视频为 B 站站外内嵌；音效由你自行放入，站点不合成任何声音。
+          </p>
+          <p class="foot-dim">数据参考：公开报道与粉丝维基 · 2026.12</p>
+        </footer>
+      </section>
+    </main>
+
+    <div class="speedo" id="speedo" aria-hidden="true">
+      <div class="speedo-num"><b id="kmh">0</b><span>km/h</span></div>
+      <div class="speedo-track"><i id="needle"></i></div>
+      <p class="speedo-label">SCROLL SPEED</p>
+    </div>
+
+    <div class="board" role="group" aria-label="弹幕音效板">
+      <p class="board-label">SOUNDBOARD</p>
+      <button type="button" data-sound="bark">汪</button>
+      <button type="button" data-sound="siuuu">SIUUU</button>
+      <button type="button" data-sound="scream">啊——</button>
+      <button type="button" data-sound="horn">WORLD CUP</button>
+    </div>
+
+    <div class="bark-overlay" id="barkOverlay" aria-hidden="true">
+      <div class="bark-text" id="barkText">WOOF WOOF WOOF</div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <div class="player" id="player" aria-hidden="true">
+      <div class="player-box" role="dialog" aria-modal="true" aria-label="视频播放">
+        <div class="player-bar">
+          <span id="playerTitle">—</span>
+          <button type="button" id="playerClose" aria-label="关闭播放器">×</button>
+        </div>
+        <div class="player-frame" id="playerFrame"></div>
+        <p class="player-hint">加载不出来？<a id="playerLink" href="https://www.bilibili.com/" target="_blank" rel="noreferrer">去 B 站看 ↗</a></p>
+      </div>
+    </div>
+  </body>
+</html>

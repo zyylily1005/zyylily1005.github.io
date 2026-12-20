@@ -1,0 +1,61 @@
+{
+  "videos": [
+    {
+      "bv": "BV1HwLKzgEnz",
+      "title": "甲亢哥speed直播看自己切片都绷不住了",
+      "short": "直播看自己切片都绷不住了",
+      "meta": "名场面 · 切片反应"
+    },
+    {
+      "bv": "BV1hcUszbEqJ",
+      "title": "BV1hcUszbEqJ",
+      "short": "BV1hcUszbEqJ",
+      "meta": "名场面"
+    },
+    {
+      "bv": "BV1QcUszbEpt",
+      "title": "BV1QcUszbEpt",
+      "short": "BV1QcUszbEpt",
+      "meta": "名场面"
+    }
+  ],
+  "tracks": [
+    {
+      "name": "World Cup (Champions)",
+      "meta": "2026 · FIFA 世界杯官方专辑",
+      "bv": "BV1jwV663EjR",
+      "label": "World Cup (Champions)"
+    },
+    {
+      "name": "Higher",
+      "meta": "2025 · 官方 MV",
+      "bv": "BV1WzNhzREKQ",
+      "label": "Higher · 官方 MV"
+    },
+    {
+      "name": "Speed Gang",
+      "meta": "2025 · EP",
+      "search": "IShowSpeed Speed Gang"
+    },
+    {
+      "name": "Trip 2 Brazil",
+      "meta": "2024 · EP · Warner",
+      "search": "IShowSpeed Trip 2 Brazil"
+    },
+    {
+      "name": "World Cup",
+      "meta": "2022 · 英国单曲榜 52 位",
+      "search": "IShowSpeed World Cup 2022"
+    },
+    {
+      "name": "Ronaldo (Sewey)",
+      "meta": "2022 · 一切的开端",
+      "search": "IShowSpeed Ronaldo Sewey"
+    },
+    {
+      "name": "Shake",
+      "meta": "2021 · 2.1 亿播放",
+      "search": "IShowSpeed Shake"
+    }
+  ]
+}
